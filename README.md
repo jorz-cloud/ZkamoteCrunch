@@ -73,3 +73,4 @@ export default defineConfig([
 ])
 
 ```
+Kamote Crunch website deployment update.
